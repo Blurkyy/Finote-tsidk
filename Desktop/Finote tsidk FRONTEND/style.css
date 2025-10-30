@@ -1,0 +1,104 @@
+body{
+    background-color: #0F3E3F; 
+    background-image: url(visuals/1.png); 
+    background-repeat: no-repeat; 
+    background-size: 100% ; 
+    color: white;
+    margin: 0px;
+    margin-bottom:0px ;
+    padding: -10px;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    margin-top: 15px;
+}
+.nav-links{
+    position: absolute;
+    right: 700px;
+    margin-top: 3px;
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+.nav-links a{
+    text-decoration: none;
+    color: #E2C675;
+    font-weight: bold;
+}
+.search-section{
+    text-align: center;
+    padding: 3px 100px 3px 100px;
+    border-radius: 50px;
+    border: none;
+    background-color: #E2C675;
+    font-family: inherit;
+    font-weight: bolder;
+    position: absolute;
+    right: 150px;
+    margin-top: 3px;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%238b5a2b" viewBox="0 0 16 16"><path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: 0.9rem center;
+    background-size: 1.1rem;
+
+}
+.don{
+    color:#0F3E3F; 
+    border: none;
+    padding: 5px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: bolder;
+    right: 10px;
+    position: absolute;
+    margin-top: 10px;
+}
+.logo{
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    top: 10px;
+    left: 0px;
+    align-items: center;
+    width: 100px;
+    height: 100px;
+    margin-top: -15px;
+    padding-top: -100px;
+    cursor:not-allowed;
+}
+.verse-box {
+    background: rgba(255, 255, 255, 0.3);
+    color: #003B3C;
+    text-align: center;
+    margin: 200px 390px;
+    padding: 50px;
+    width: 40%;
+    border-radius: 50px;
+    backdrop-filter: blur(0px);
+    box-shadow: -15px 15px 0px 0px rgba(0, 0, 0, 0.15);
+}
+
+.verse-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+verse-ref {
+    margin-top: 10px;
+    font-style: italic;
+}
+footer {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+    color:#ffffff;
+}
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+}
